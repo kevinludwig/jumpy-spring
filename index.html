@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spring Sidescroller</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #1a1a2e;
+      font-family: system-ui, sans-serif;
+    }
+    #game-container {
+      box-shadow: 0 0 0 4px #16213e;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    #game-canvas {
+      display: block;
+      background: #0f3460;
+    }
+    #instructions {
+      position: absolute;
+      bottom: 1rem;
+      left: 50%;
+      transform: translateX(-50%);
+      color: #e94560;
+      font-size: 0.9rem;
+      text-shadow: 0 0 4px #000;
+    }
+  </style>
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas" width="900" height="500"></canvas>
+  </div>
+  <p id="instructions">← → move &nbsp; Space / ↑ jump (tap = small over gap, double-tap = big jump up a level)</p>
+  <script src="game.js"></script>
+</body>
+</html>
